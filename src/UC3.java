@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 
+=======
+>>>>>>> dev
 public class UC3 {
     public static void main(String[] args) {
         MyLinkedList<Integer> list = new MyLinkedList<>();
