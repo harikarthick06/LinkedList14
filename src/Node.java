@@ -1,10 +1,10 @@
 
 
-public class Node<T> {
+public class ListNode<T> {
     T data;
-    Node<T> next;
+    ListNode<T> next;
 
-    public Node(T data) {
+    public ListNode(T data) {
         this.data = data;
         this.next = null;
     }
